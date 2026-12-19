@@ -1,0 +1,6 @@
+{
+  "name": "AhmedHanyFC",
+  "description": "AhmedHanyFC — 3D arcade football featuring 2v2 street arena and 5v5 khomasi stadium matches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
